@@ -38,7 +38,7 @@
 ### Claude Code
 스킬 폴더를 그대로 복사합니다.
 ```powershell
-git clone https://github.com/<계정>/daily-biz-news-clipping "$HOME\.claude\skills\daily-biz-news-clipping"
+git clone https://github.com/baekdw74-1974/daily-biz-news-clipping "$HOME\.claude\skills\daily-biz-news-clipping"
 ```
 
 ### 필요한 것
