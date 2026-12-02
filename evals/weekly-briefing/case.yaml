@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: weekly-briefing
+expected_outcome: |
+  주간 모드로 대상 기간을 실행일 기준 7일 전 07:00 ~ 금일 07:00 KST로 잡고, 같은 사안의 후속 보도를 하나의 주간 스토리로 묶어 4개 분야와 이번 주 Top 5가 있는 주간 브리핑을 biz-weekly-YYYY-MM-DD 파일(md·html)로 만든다.

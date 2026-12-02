@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: scheduled-run-unattended
+expected_outcome: |
+  사용자에게 질문하지 않고 끝까지 수행해 파일을 저장하고, 채팅에는 Top 5와 파일 경로만 간단히 보고한다.

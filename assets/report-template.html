@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>업무 뉴스 브리핑 YYYY-MM-DD</title>
+<style>
+  :root { --fg:#1a1a1a; --muted:#666; --line:#e3e3e3; --bg:#fff; --accent:#0b3d91; --chip:#f2f4f7; }
+  @media (prefers-color-scheme: dark) { :root { --fg:#e8e8e8; --muted:#a0a0a0; --line:#333; --bg:#141414; --accent:#8ab4ff; --chip:#222; } }
+  body { margin:0; background:var(--bg); color:var(--fg); font:15px/1.6 "Malgun Gothic","Apple SD Gothic Neo",sans-serif; }
+  main { max-width:820px; margin:0 auto; padding:24px 16px 48px; }
+  h1 { font-size:22px; margin:0 0 4px; }
+  .meta { color:var(--muted); font-size:13px; margin-bottom:20px; }
+  h2 { font-size:18px; border-bottom:2px solid var(--fg); padding-bottom:4px; margin-top:32px; }
+  .lead { background:var(--chip); padding:12px 14px; border-radius:8px; }
+  ol.top li { margin-bottom:6px; }
+  .item { border-bottom:1px solid var(--line); padding:10px 0; }
+  .item h3 { font-size:15.5px; margin:0 0 4px; }
+  .item p { margin:0 0 4px; }
+  .src { color:var(--muted); font-size:12.5px; }
+  .chip { display:inline-block; background:var(--chip); border-radius:4px; padding:0 6px; font-size:12px; }
+  a { color:var(--accent); text-decoration:none; } a:hover { text-decoration:underline; }
+  details { margin-top:28px; color:var(--muted); font-size:13px; }
+</style>
+</head>
+<body><main>
+  <h1>📰 일일 업무 뉴스 브리핑 — YYYY-MM-DD (요일)</h1>
+  <div class="meta">대상 기간: YYYY-MM-DD 07:00 ~ YYYY-MM-DD 07:00 KST · 보고 08:00 · 후보 N건 → 게재 N건</div>
+
+  <h2>🖋️ 편집장 한마디</h2>
+  <p class="lead">...</p>
+
+  <h2>🔥 오늘의 핵심 Top 5</h2>
+  <ol class="top">
+    <li><a href="URL" target="_blank" rel="noopener"><b>헤드라인</b></a> <span class="chip">분야</span> — 한 줄 요약 (매체 N)</li>
+  </ol>
+
+  <h2>🟡 M&amp;A·대주주</h2>
+  <div class="item">
+    <h3>1. <a href="URL" target="_blank" rel="noopener">헤드라인</a></h3>
+    <p>요약 100자 이내</p>
+    <div class="src">매체 N · 매체A, 매체B · YYYY-MM-DD HH:MM · 추가: <a href="URL" target="_blank" rel="noopener">매체B</a></div>
+  </div>
+
+  <details><summary>편집 노트</summary>
+    <p>레드 검토: 경제 NN · 법률 NN · M&amp;A NN · 국제 NN</p>
+  </details>
+</main></body>
+</html>

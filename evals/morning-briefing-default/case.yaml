@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: morning-briefing-default
+expected_outcome: |
+  2026-11-30 기준 11/29 07:00~11/30 07:00 KST 뉴스로 4개 분야 클리핑과 Top 5를 담은 md/html 보고서를 저장한다.

@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: specific-date-briefing
+expected_outcome: |
+  대상 기간을 2026-11-26 07:00~2026-11-27 07:00 KST로 잡고, 해당 기간 기사만으로 전체 브리핑을 만든다. 관심 분야를 언급해도 4개 분야를 모두 다룬다.
